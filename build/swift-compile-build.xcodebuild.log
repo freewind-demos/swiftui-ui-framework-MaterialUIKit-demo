@@ -1,0 +1,9 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project /Volumes/SN550-2T/freewind-demos/swiftui-ui-framework-MaterialUIKit-demo/MaterialUIKitShowcase.xcodeproj -scheme MaterialUIKitShowcase -configuration Debug build
+
+Resolve Package Graph
+
+
+Resolved source packages:
+  MaterialUIKit: https://github.com/aumChauhan/MaterialUIKit.git @ 2.0.1
+

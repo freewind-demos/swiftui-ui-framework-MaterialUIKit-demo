@@ -1,0 +1,40 @@
+name: MaterialUIKitShowcase
+options:
+  deploymentTarget:
+    iOS: "15.0"
+packages:
+  MaterialUIKit:
+    url: https://github.com/aumChauhan/MaterialUIKit.git
+    exactVersion: 2.0.1
+targets:
+  MaterialUIKitShowcase:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: Sources
+      - path: Resources
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.freewind.materialuikitshowcase
+        PRODUCT_NAME: MaterialUIKitShowcase
+        SWIFT_VERSION: 6.0
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: 1.0.0
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: MaterialUIKit Demo
+        INFOPLIST_KEY_LSRequiresIPhoneOS: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        TARGETED_DEVICE_FAMILY: "1,2"
+    dependencies:
+      - package: MaterialUIKit
+    productName: MaterialUIKitShowcase
+schemes:
+  MaterialUIKitShowcase:
+    build:
+      targets:
+        MaterialUIKitShowcase: all
+    run:
+      config: Debug
